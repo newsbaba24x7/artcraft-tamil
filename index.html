@@ -308,7 +308,7 @@ dialog img { display: block; width: 100%; height: auto; max-height: 82vh; object
           <td data-label="Tamil catalog">In the app: <span class="mono">ta.tsv</span><div class="cell-note">Also <span class="mono">cadcraft.tsv</span> in craft-i18n #226</div></td>
           <td data-label="App pull request"><a href="https://github.com/storytold/cadcraft/pull/3105">cadcraft #3105</a><div class="cell-note">Follow-up: <a href="https://github.com/storytold/cadcraft/pull/3499">cadcraft #3499</a></div></td>
           <td data-label="Font pull request"><a href="https://github.com/storytold/cadcraft/pull/3106">cadcraft #3106</a></td>
-          <td data-label="Status"><div class="status"><span class="pill merged">Merged 25 Nov</span><p>tanish2k09 landed it through #3470. The follow-up #3499 helps the app find a Tamil font installed outside the usual folders, for example on NixOS or Flatpak. FredApps asked for changes, which are made, and it waits for a re-review. The font PR #3106 has green CI and waits for review.</p><p class="facts"><b>1,507</b> rows on main · <span class="rv">✓ Native review done</span> · 14 Nov</p></div></td>
+          <td data-label="Status"><div class="status"><span class="pill merged">Merged 25 Nov</span><p>tanish2k09 landed it through #3470. The follow-up #3499 helps the app find a Tamil font installed outside the usual folders, for example on NixOS or Flatpak. FredApps asked for changes, which are made, and it waits for a re-review. The font PR #3106 waits for review, and its CI runs wait for a maintainer's approval.</p><p class="facts"><b>1,507</b> rows on main · <span class="rv">✓ Native review done</span> · 14 Nov</p></div></td>
         </tr>
 
         <tr>
@@ -406,8 +406,8 @@ dialog img { display: block; width: 100%; height: auto; max-height: 82vh; object
     <div class="note">
       <h2>Shared catalogs and fonts</h2>
       <ul>
-        <li><a href="https://github.com/storytold/craft-i18n/pull/226">craft-i18n #226</a> holds the Tamil catalogs for seven apps and the launcher. Open since 10 Nov. dotCooCoo, a collaborator, reviewed it on 6 Dec; current main was merged in and the review answered on 8 Dec. It replaces the closed #150.</li>
-        <li><a href="https://github.com/storytold/craft-fonts/pull/21">craft-fonts #21</a> by kulveersingh merged on 11 Nov with Noto Sans Tamil. The four open font pull requests move each app's pin to that revision. VectorCraft's main now pins a later craft-fonts with Noto Sans Tamil, so its font PR was closed.</li>
+        <li><a href="https://github.com/storytold/craft-i18n/pull/226">craft-i18n #226</a> holds the Tamil catalogs for seven apps and the launcher. Open since 10 Nov. dotCooCoo, a collaborator, reviewed it on 6 Dec; current main was merged in and the review answered on 8 Dec. On 8 Dec dotCooCoo confirmed that every point is addressed, and that the VectorCraft rows in both pull requests now agree. A maintainer's CI approval and review are left. It replaces the closed #150.</li>
+        <li><a href="https://github.com/storytold/craft-fonts/pull/21">craft-fonts #21</a> by kulveersingh merged on 11 Nov with Noto Sans Tamil. The four open font pull requests move each app's pin to craft-fonts c1db6d1, which includes it. VectorCraft's main now pins a later craft-fonts with Noto Sans Tamil, so its font PR was closed.</li>
       </ul>
     </div>
     <div class="note">
