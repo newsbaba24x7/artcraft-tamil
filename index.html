@@ -229,7 +229,7 @@ dialog img { display: block; width: 100%; height: auto; max-height: 82vh; object
 
 <div class="wrap">
   <header>
-    <div class="eyebrow">Tamil interface · <span class="mono">ta</span> · checked 12 Dec 2026</div>
+    <div class="eyebrow">Tamil interface · <span class="mono">ta</span> · checked 17 Dec 2026</div>
     <h1>ArtCraft in Tamil <span class="ta">தமிழ்</span></h1>
     <p class="lede">Where each Craft app's Tamil interface stands: the catalog in craft-i18n, the pull request that switches Tamil on in the app, the craft-fonts pin that brings Noto Sans Tamil, and a screenshot of the app running in Tamil where one exists.</p>
     <div class="summary" aria-label="Summary">
@@ -280,7 +280,7 @@ dialog img { display: block; width: 100%; height: auto; max-height: 82vh; object
           <td data-label="Tamil catalog">In the app: <span class="mono">ta.tsv</span><div class="cell-note">Also <span class="mono">vectorcraft.tsv</span> in craft-i18n #226</div></td>
           <td data-label="App pull request"><a href="https://github.com/storytold/vectorcraft/pull/6883">vectorcraft #6883</a></td>
           <td data-label="Font pull request">Not needed now<div class="cell-note"><a href="https://github.com/storytold/vectorcraft/pull/6896">#6896</a> was closed on 6 Dec: VectorCraft's own craft-fonts pin now has Noto Sans Tamil</div></td>
-          <td data-label="Status"><div class="status"><span class="pill open">Open · conflicts with main</span><p>bflatastic approved #6883 on 15 Nov. dotCooCoo's 6 Dec review was answered on 8 Dec, and dotCooCoo confirmed that every point is done. On 12 Dec a native speaker's words for Arc, Curve, processor, app and desktop app were added. Since 9 Dec it conflicts with main again: main added a Hebrew web font on the same lines as the Tamil one, so CI can't run until current main goes in.</p><p>The Tamil for the Language Packs page (25 rows) is ready, and follows after #6883.</p><p class="facts"><b>11,075</b> rows, 4,075 of them messages · <span class="rv">✓ Native review done</span> · 12 Dec</p></div></td>
+          <td data-label="Status"><div class="status"><span class="pill open">Open · changes asked</span><p>bflatastic approved #6883 on 15 Nov. dotCooCoo's 6 Dec review was answered on 8 Dec, and dotCooCoo confirmed that every point is done. On 12 Dec a native speaker's words for Arc, Curve, processor, app and desktop app were added. Since 9 Dec it conflicts with main again: main added a Hebrew web font on the same lines as the Tamil one, so CI can't run until current main goes in.</p><p>On 17 Dec dotCooCoo said the earlier points still hold, and asked for three things: current main merged in, keeping both the Hebrew and the Tamil fonts; a stray full stop removed from the Pathfinder › Add menu label; and the same row count and message status in every document. Once these are in and CI passes, it can go in.</p><p>The Tamil for the Language Packs page (25 rows) is ready, and follows after #6883.</p><p class="facts"><b>11,075</b> rows, 4,075 of them messages · <span class="rv">✓ Native review done</span> · 12 Dec</p></div></td>
         </tr>
 
         <tr>
@@ -308,7 +308,7 @@ dialog img { display: block; width: 100%; height: auto; max-height: 82vh; object
           <td data-label="Tamil catalog">In the app: <span class="mono">ta.tsv</span><div class="cell-note">Also <span class="mono">cadcraft.tsv</span> in craft-i18n #226</div></td>
           <td data-label="App pull request"><a href="https://github.com/storytold/cadcraft/pull/3105">cadcraft #3105</a><div class="cell-note">Follow-up: <a href="https://github.com/storytold/cadcraft/pull/3499">cadcraft #3499</a></div></td>
           <td data-label="Font pull request"><a href="https://github.com/storytold/cadcraft/pull/3106">cadcraft #3106</a></td>
-          <td data-label="Status"><div class="status"><span class="pill merged">Merged 25 Nov</span><p>tanish2k09 landed it through #3470. The follow-up #3499 helps the app find a Tamil font installed outside the usual folders, for example on NixOS or Flatpak. FredApps asked for changes, which are made, and it waits for a re-review. The font PR #3106 waits for review, and its CI runs wait for a maintainer's approval.</p><p class="facts"><b>1,507</b> rows on main · <span class="rv">✓ Native review done</span> · 14 Nov</p></div></td>
+          <td data-label="Status"><div class="status"><span class="pill merged">Merged 25 Nov</span><p>tanish2k09 landed it through #3470. The follow-up #3499 helps the app find a Tamil font installed outside the usual folders, for example on NixOS or Flatpak. FredApps asked for changes, which are made, and it waits for a re-review; it now conflicts with main. The font PR #3106 waits for review, and its CI runs wait for a maintainer's approval.</p><p class="facts"><b>1,507</b> rows on main · <span class="rv">✓ Native review done</span> · 14 Nov</p></div></td>
         </tr>
 
         <tr>
@@ -319,10 +319,10 @@ dialog img { display: block; width: 100%; height: auto; max-height: 82vh; object
               <span class="cap">Window menu and panels · 15 Nov</span>
             </button>
           </td>
-          <td data-label="Tamil catalog">In the app (none in craft-i18n)</td>
-          <td data-label="App pull request"><a href="https://github.com/storytold/lightcraft/pull/4200">lightcraft #4200</a></td>
+          <td data-label="Tamil catalog">Was in the app's own files (#4200, closed); none in craft-i18n yet</td>
+          <td data-label="App pull request"><a href="https://github.com/storytold/lightcraft/pull/4200">lightcraft #4200</a><div class="cell-note">Closed on 15 Dec</div></td>
           <td data-label="Font pull request"><a href="https://github.com/storytold/lightcraft/pull/4199">lightcraft #4199</a></td>
-          <td data-label="Status"><div class="status"><span class="pill open">Open · waiting for review</span><p>Current main was merged into both on 22 Nov, and both conflict with main again. wanikhawar approved the font PR #4199 on 2 Dec. On 10 Dec eliets2 noted that <span class="mono">flake.lock</span> looked unchanged; the 12 Dec reply shows that #4199 updates it. #4199 merges first.</p><p class="facts"><b>3,003</b> rows: 2,665 messages, 338 formats · <span class="rv">✓ Native review done</span> · 15 Nov · 4 new messages await review</p></div></td>
+          <td data-label="Status"><div class="status"><span class="pill open">Font pull request open</span><p>wanikhawar closed #4200 on 15 Dec: it changed the app's own language files, which the Craft house rules leave to craft-i18n; it depended on #4199; and it conflicted with main. Indic font fallback has since landed in LightCraft (#5166), and wanikhawar suggested craft-i18n for the Tamil strings.</p><p>The font PR #4199, which wanikhawar approved on 2 Dec, is still open. Current main was merged into it on 22 Nov, and it conflicts with main again. On 10 Dec eliets2 noted that <span class="mono">flake.lock</span> looked unchanged; the 12 Dec reply shows that #4199 updates it.</p><p class="facts"><b>3,003</b> rows in the closed #4200: 2,665 messages, 338 formats · <span class="rv">✓ Native review done</span> · 15 Nov · 4 new messages await review</p></div></td>
         </tr>
 
         <tr>
@@ -336,7 +336,7 @@ dialog img { display: block; width: 100%; height: auto; max-height: 82vh; object
           <td data-label="Tamil catalog">In the app: <span class="mono">ta.tsv</span><div class="cell-note">Also <span class="mono">filmcraft.tsv</span> in craft-i18n #226</div></td>
           <td data-label="App pull request"><a href="https://github.com/storytold/filmcraft/pull/4725">filmcraft #4725</a></td>
           <td data-label="Font pull request">—</td>
-          <td data-label="Status"><div class="status"><span class="pill open">Open · waiting for review</span><p>Current main was merged in on 22 Nov. It conflicts with main again.</p><p class="facts"><b>3,739</b> rows · <span class="rv">✓ Native review done</span> · 15 Nov · 5 new rows await review</p></div></td>
+          <td data-label="Status"><div class="status"><span class="pill open">Open · changes asked</span><p>Current main was merged in on 22 Nov. It conflicts with main again.</p><p>On 14 Dec whatever-industries asked for current main, a comparison with craft-i18n's Tamil catalog, an update to issue #4205, and a check of the language picker, the Tamil font and the saved language after a restart, against their craft-i18n work in #6210.</p><p class="facts"><b>3,739</b> rows · <span class="rv">✓ Native review done</span> · 15 Nov · 5 new rows await review</p></div></td>
         </tr>
 
         <tr>
@@ -406,15 +406,15 @@ dialog img { display: block; width: 100%; height: auto; max-height: 82vh; object
     <div class="note">
       <h2>Shared catalogs and fonts</h2>
       <ul>
-        <li><a href="https://github.com/storytold/craft-i18n/pull/226">craft-i18n #226</a> holds the Tamil catalogs for eight apps and the launcher. Open since 10 Nov. dotCooCoo, a collaborator, reviewed it on 6 Dec; current main was merged in and the review answered on 8 Dec. On 8 Dec dotCooCoo confirmed that every point is addressed, and that the VectorCraft rows in both pull requests now agree. 102 PdfCraft rows followed on 9 Dec; a maintainer approved the CI on 10 Dec, and it passed. On 12 Dec current main went in again, with the PhotoCraft, TextureCraft and DeckCraft rows and a native speaker's words for terms across the apps; CI for these waits for approval. It has had the "needs decision" label since 7 Dec, and a maintainer's review is left. It replaces the closed #150.</li>
+        <li><a href="https://github.com/storytold/craft-i18n/pull/226">craft-i18n #226</a> holds the Tamil catalogs for eight apps and the launcher. Open since 10 Nov. dotCooCoo, a collaborator, reviewed it on 6 Dec; current main was merged in and the review answered on 8 Dec. On 8 Dec dotCooCoo confirmed that every point is addressed, and that the VectorCraft rows in both pull requests now agree. 102 PdfCraft rows followed on 9 Dec; a maintainer approved the CI on 10 Dec, and it passed. On 12 Dec current main went in again, with the PhotoCraft, TextureCraft and DeckCraft rows and a native speaker's words for terms across the apps; CI for these waits for approval. Since 16 Dec it conflicts with main in <span class="mono">ATTRIBUTION.md</span>. It has had the "needs decision" label since 7 Dec, and a maintainer's review is left. It replaces the closed #150.</li>
         <li><a href="https://github.com/storytold/craft-fonts/pull/21">craft-fonts #21</a> by kulveersingh merged on 11 Nov with Noto Sans Tamil. The four open font pull requests move each app's pin to craft-fonts c1db6d1, which includes it. VectorCraft's main now pins a later craft-fonts with Noto Sans Tamil, so its font PR was closed.</li>
       </ul>
     </div>
     <div class="note">
       <h2>Our open pull requests</h2>
       <ul>
-        <li>No conflicts: craft-i18n #226, pdfcraft #9570, gridcraft #4317 and both CADCraft pull requests.</li>
-        <li>vectorcraft #6883, pdfcraft #7129, both LightCraft pull requests, filmcraft #4725 and wordcraft #6392 conflict with main again. Current main goes in when a reviewer or maintainer asks, as the Craft house rules say.</li>
+        <li>No conflicts: pdfcraft #9570, gridcraft #4317 and cadcraft #3106.</li>
+        <li>craft-i18n #226, vectorcraft #6883, pdfcraft #7129, cadcraft #3499, lightcraft #4199, filmcraft #4725 and wordcraft #6392 conflict with main again. Current main goes in when a reviewer or maintainer asks, as the Craft house rules say; for vectorcraft #6883 and filmcraft #4725 they have now asked.</li>
         <li>CI hasn't run yet on most of them: fork pull requests need a maintainer to approve the workflow runs, and CI can't start while a pull request conflicts with main. craft-i18n #226's CI was approved on 10 Dec and passed.</li>
       </ul>
     </div>
@@ -442,7 +442,7 @@ dialog img { display: block; width: 100%; height: auto; max-height: 82vh; object
     </div>
   </section>
 
-  <footer>Tamil work by <a href="https://github.com/newsbaba24x7">@newsbaba24x7</a>. Pull request states were read from GitHub on 12 Dec 2026.</footer>
+  <footer>Tamil work by <a href="https://github.com/newsbaba24x7">@newsbaba24x7</a>. Pull request states were read from GitHub on 17 Dec 2026.</footer>
 </div>
 
 <dialog id="viewer" aria-label="Screenshot">
